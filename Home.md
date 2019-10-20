@@ -21,7 +21,7 @@
 ### Adminisztrátorok átal elérhető funkciók: 
 * Moderátori jog adása és elvétele 
 * Adatlap létrehozása, módosítása, törlése 
-*Jutalékok, bónuszok számolása
+* Jutalékok, bónuszok számolása
 
 ### Nem funkcionális feltételek: 
 * Egyszerű, letisztult és felhasználóbarát felület 
