@@ -10,15 +10,7 @@
 * Szabadságolások és szünetek kezelése
 
 ### Dolgozók átal elérhető funkciók:
-* Saját adatlap módosítása: 
-** Adatlap részei:
-*** Név 
-*** Szül. dátum és hely 
-*** Anyja neve 
-*** Végzettség 
-*** TAJ szám 
-*** Adószám 
-*** Banksz. szám 
+* Saját adatlap módosítása (Adatlap részei: Név, Szül. dátum és hely, Anyja neve, Végzettség, TAJ szám, Adószám, Banksz. szám 
 * Beléptető felület 
 * Szüneteket kezelő felület
 
